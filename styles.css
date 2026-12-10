@@ -1006,3 +1006,96 @@ padding: 1.5rem;
     margin: 0 auto 1.25rem;
     border-radius: 10px;
 }
+/* ================= SOLID DARK GREEN BAR BEHIND SERVICE CARD TEXT ================= */
+.service-card-overlay {
+    background: #143622 !important; /* Solid dark green bar matching the text height */
+    padding: 0.9rem 1.25rem !important;
+    border-top: 2px solid #1d4d31;
+}
+
+.service-card-overlay h3 {
+    color: #ffffff !important;
+    margin: 0;
+}
+/* ================= UNIFIED MOBILE & DESKTOP GRID FOR ALL SERVICE PAGES ================= */
+.lawn-four-grid,
+.lawn-details-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 1.25rem !important;
+}
+
+.lawn-service-card,
+.detail-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.lawn-card-img,
+.detail-card-img {
+    height: 220px;
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--black);
+}
+
+.lawn-card-img img,
+.detail-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dark green title bar matching your home page cards */
+/* Clean dark green headings outside/below the photos on subpages only */
+.lawn-card-content h3,
+.detail-card-body h3 {
+    background-color: transparent !important;
+    color: #143622 !important;
+    font-size: 1.25rem;
+    font-weight: 800;
+    padding: 0 !important;
+    margin: 0 0 0.65rem 0 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+.lawn-card-content,
+.detail-card-body {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.lawn-card-content p,
+.detail-card-body p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-gray);
+}
+
+/* Tablet: 2 columns (exact same breakpoint as index.html) */
+@media (max-width: 1024px) {
+    .lawn-four-grid,
+    .lawn-details-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* Mobile: Clean single column (exact same breakpoint as index.html) */
+@media (max-width: 600px) {
+    .lawn-four-grid,
+    .lawn-details-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.25rem !important;
+    }
+
+    .lawn-card-img,
+    .detail-card-img {
+        height: 240px;
+    }
+}
