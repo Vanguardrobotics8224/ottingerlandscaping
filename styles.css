@@ -124,15 +124,26 @@ a {
     transform: translateY(-8.5px) rotate(-45deg);
 }
 
-/* Navigation Drawer */
+
 .nav-drawer {
     display: none;
     flex-direction: column;
-    background-color: var(--black);
+    position: absolute; /* Floats cleanly over the page instead of pushing it down */
+    top: 100%;
+    right: 0;           /* Locks it to the right edge */
+    width: 25%;         /* 1/4 of the screen width on desktop */
+    min-width: 220px;   /* Keeps text readable on phones without squishing */
+    background-color: #ffffff;
     color: var(--white);
     padding: 1rem 1.5rem 1.5rem;
     border-top: 2px solid var(--dark-green);
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom-left-radius: 10px;
+    text-align: right;
+    z-index: 1001;
 }
+
 
 .nav-drawer.open {
     display: flex;

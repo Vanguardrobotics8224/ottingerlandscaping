@@ -56,31 +56,26 @@
         </div>
     </section>
 
-	  <!-- 3 Feature Buttons Below Past Projects -->
+	  <!-- checkmark -->
     <section class="album-section" id="projects">
         <div class="feature-btns-row">
-            <a href="" class="free-quote-btn">Commercial Propertys</a>
-            <a href="#storm-updates" class="free-quote-btn">Residential Propertys</a>
-            <a href="#equipment" class="free-quote-btn">Overgrown property work</a>
+            <a href="lawnpg.html" class="free-quote-btn">Commercial Properties</a>
+            <a href="lawnpg.html" class="free-quote-btn">Residential Properties</a>
+            <a href="lawnpg.html" class="free-quote-btn">Overgrown property work</a>
         </div>
-    </section>
+		 </section>
 	
-    <!-- ================= EVERY MOWING VISIT INCLUDES ================= -->
-    <section class="services-section" id="mowing-includes">
-        <div class="visit-intro-header">
-            <h2 class="section-heading">Every Mowing Visit Includes</h2>
-            <a href="https://clienthub.getjobber.com/hubs/06ca9479-57d1-47b6-9693-27ca0710a1b7/public/requests/588938/new" target="_blank" rel="noopener noreferrer" class="free-quote-btn">Get Your Estimate</a>
-        </div>
-
-        <!-- 4 Sections: Mowing, Trimming, Edging, Clean Up -->
-        <div class="lawn-four-grid">
+	        <!-- 4 Sections: Mowing, Trimming, Edging, Clean Up -->
+         <section class="album-section" id="projects">
+ 
+	<div class="lawn-four-grid">
             <div class="lawn-service-card">
                 <div class="lawn-card-img">
                     <img src="images/lawn17.jpg" alt="Mowing service">
                 </div>
                 <div class="lawn-card-content">
                     <h3>Mowing</h3>
-                    <p>Your lawn is mowed at the appropriate height for the season and growing conditions. The grass clippings will be mulched.</p>
+                    <p>Your lawn is mowed at the appropriate height for the season and growing conditions. The grass clippings will be mulched. </p>
                 </div>
             </div>
 
@@ -96,7 +91,7 @@
 
             <div class="lawn-service-card">
                 <div class="lawn-card-img">
-                    <img src="images/garden1.jpg" alt="Edging service">
+                    <img src="images/garden1.jpg" alt="Edging">
                 </div>
                 <div class="lawn-card-content">
                     <h3>Edging</h3>
@@ -106,7 +101,7 @@
 
             <div class="lawn-service-card">
                 <div class="lawn-card-img">
-                    <img src="images/problow.jpg" alt="Clean up service">
+                    <img src="images/problow.jpg" alt="problow">
                 </div>
                 <div class="lawn-card-content">
                     <h3>Clean Up</h3>
@@ -114,13 +109,15 @@
                 </div>
             </div>
         </div>
+		 
     </section>
 
-	    <!-- ================= PAST PROJECTS (AUTO-ROTATING ALBUM) ================= -->
+	
+       <!--  grass slideshow  -->
     <section class="album-section" id="projects">
         <h2 class="section-heading">Your lawn can look like this!</h2>
 
-        <!-- Arrows positioned completely on the left and right of the photos -->
+        <!-- Arrows  -->
         <div class="album-carousel-wrapper">
             <button class="scroll-btn album-side-btn" id="albumPrev" aria-label="Previous project">&#10094;</button>
 
@@ -203,7 +200,7 @@
     </div>
 </section>
 
-    <!-- ================= GOOGLE-STYLE CLIENT REVIEWS SLIDESHOW ================= -->
+    <!-- GOOGLE REVIEWS  -->
     <section class="reviews-section" id="reviews">
         <h2 class="section-heading">What Our Clients Say</h2>
 
@@ -285,7 +282,7 @@
                 </p>
             </div>
         </div>
-    <!-- Review 3 -->
+    <!-- Review 4 -->
             <div class="google-review-card">
                 <div class="g-review-header">
                     <div class="g-reviewer-info">
@@ -309,7 +306,7 @@
                     "We have used Ottinger for many years and are always impressed by their work ethic. During a storm the driveway is always plowed before I wake up! I very highly recommend them! You won't be disappointed"
                 </p>
             </div>
-		     <!-- Review 4 -->
+		     <!-- Review 5 -->
             <div class="google-review-card">
                 <div class="g-review-header">
                     <div class="g-reviewer-info">
@@ -334,7 +331,7 @@
 THANK YOU!!"
                 </p>
             </div>
-		 		     <!-- Review 4 -->
+		 		     <!-- Review 6 -->
             <div class="google-review-card">
                 <div class="g-review-header">
                     <div class="g-reviewer-info">
@@ -367,7 +364,7 @@ THANK YOU!!"
 	
 
 
-	    <!-- ================= FOOTER ================= -->
+	    <!--  FOOTER  -->
     <footer class="site-footer" id="contact">
         <div class="footer-centered">
             <!-- Centered Logo at Top -->
@@ -404,7 +401,7 @@ THANK YOU!!"
             };
         }
 
-        /* 2. Past Projects Left/Right Arrows & Auto-Rotate */
+        /*  grass Left/Right Arrows & Auto-Rotate */
         const track = document.getElementById("albumTrack");
         const prevBtn = document.getElementById("albumPrev");
         const nextBtn = document.getElementById("albumNext");
@@ -453,7 +450,7 @@ THANK YOU!!"
             }, 3500);
         }
 
-        /* 3. Google Client Reviews Slideshow */
+        /* Google  Reviews  */
         const cards = document.querySelectorAll(".google-review-card");
         const dotsBox = document.getElementById("reviewDots");
         let idx = 0;
